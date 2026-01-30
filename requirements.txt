@@ -1,0 +1,23 @@
+# [AMIS] Projet Réseaux de Neurones
+# Classification de Chiffres Manuscrits avec MNIST
+# Dépendances Python
+
+# Deep Learning
+tensorflow>=2.10.0
+
+# Calcul numérique
+numpy>=1.21.0
+
+# Visualisation
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# Machine Learning & Métriques
+scikit-learn>=1.0.0
+
+# Data handling
+pandas>=1.4.0
+
+# Jupyter (optionnel, pour exécuter le notebook)
+jupyter>=1.0.0
+notebook>=6.4.0
